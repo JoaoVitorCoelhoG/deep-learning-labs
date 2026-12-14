@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Dados e modelos (grandes demais para versionar)
+data/
+datasets/
+*.csv
+*.h5
+*.hdf5
+*.pkl
+*.pt
+*.pth
+*.ckpt
+*.npy
+*.npz
+*.zip
+*.tar.gz
+
+# Saídas
+outputs/
+runs/
+logs/
+wandb/
+*.log
+
+# Sistema operacional e editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
